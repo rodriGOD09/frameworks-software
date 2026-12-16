@@ -1,0 +1,3 @@
+cambia el tiempo por 1 minuto 30 segundo y cada vez que el jugador quiera ofrecer el pez y sea incorrecto restale 10 segundos al tiempo
+
+recuerda modificar las instrucciones con los nuevos parametros

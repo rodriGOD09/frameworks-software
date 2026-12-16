@@ -1,0 +1,104 @@
+Actúa como un programador especializado en Java y desarrollo de videojuegos sencillos. Necesito que me ayudes a crear un juego educativo utilizando Apache NetBeans.
+
+Quiero desarrollar un juego de pesca que sirva para aprender y practicar conceptos básicos de programación. La temática será de pesca: el jugador estará en un barco y tendrá que pescar diferentes peces que contienen respuestas a preguntas y acertijos relacionados con programación.
+
+Crear un juego interactivo y entretenido en el que el jugador pueda aprender programación mientras juega. El programa debe funcionar correctamente en Apache NetBeans y tener una interfaz visual fácil de entender.
+
+El juego tendrá tres temas principales de programación:
+
+1. Variables y tipos de datos: preguntas sobre variables, int, double, String, boolean, entre otros.
+2. Condicionales (if, else): acertijos y ejercicios para completar o identificar condiciones.
+3. Ciclos o bucles (for, while): preguntas sobre su funcionamiento, códigos incompletos y ejercicios sencillos.
+
+Al comenzar una partida, el jugador podrá elegir uno de los tres temas y todas las preguntas, acertijos y respuestas de esa partida estarán relacionadas con el tema seleccionado.
+
+
+Menú principal:
+Al iniciar el programa debe aparecer un menú con tres opciones:
+
+* Jugar.
+* Instrucciones.
+* Salir.
+
+Selección de tema:
+Al presionar Jugar, aparecerán los tres temas de programación para que el jugador elija uno.
+
+Mecánica del juego:
+
+* El jugador aparecerá en un barco con una caña de pescar.
+* Deberá lanzar la caña hacia el agua, donde habrá peces nadando de un lado a otro.
+* Cuando la caña toque un pez, lo atrapará y lo arrastrará hacia arriba.
+* Cada pez tendrá una respuesta aleatoria relacionada con el tema elegido.
+* Al inicio de cada partida se mostrarán dos notas con acertijos, preguntas o fragmentos de código incompletos que el jugador tendrá que resolver.
+* El objetivo será encontrar los peces que tengan las respuestas correctas a los acertijos.
+* Para contestar el acertijo deberá haber un botón de ofrecer pez en la sección donde aparece el acertijo.
+
+
+* Si el jugador pesca un pez con una respuesta incorrecta, podrá llevarlo a una tienda para venderlo.
+* En la tienda tendrá la posibilidad de recibir una oferta de intercambio o compra de una respuesta que podría resolver alguno de sus acertijos.
+* Las ofertas serán aleatorias, por lo que no siempre aparecerá la respuesta que necesita.
+* Si no le interesa la oferta, podrá desechar el pez.
+
+
+* Cada partida tendrá un límite de 2 minutos.
+* El jugador contará con 3 vidas.
+* Si termina el tiempo y no consigue encontrar la respuesta del acertijo, perderá una vida.
+* Después de perder una vida, la partida se reiniciará para intentar resolver nuevamente los acertijos.
+* Cuando se terminen las 3 vidas, aparecerá una pantalla de derrota.
+* Al perder aparecerán las opciones de nueva partida y salir del programa.
+* Si el jugador contesta con una respuesta correcta se restara 10 segundos de tiempo
+
+
+Debe existir una sección donde se explique cómo lanzar la caña, pescar, vender peces y conseguir las respuestas.
+
+
+
+* El programa debe estar desarrollado en Java.
+* Debe poder ejecutarse desde Apache NetBeans.
+* Utilizar herramientas y librerías compatibles con Java.
+* La interfaz debe ser visual, preferentemente utilizando Java Swing.
+* El código debe estar organizado y utilizar nombres de variables y métodos fáciles de entender.
+* No utilizar programas externos para ejecutar el juego.
+* Los movimientos de los peces deben ser animados y realizarse de manera fluida.
+
+
+
+* Evitar que el juego se cierre inesperadamente.
+* Verificar que las opciones del menú funcionen correctamente.
+* Evitar que se pueda pescar o vender un pez cuando no corresponde.
+* Controlar que el tiempo y las vidas no tengan valores negativos.
+* Si el jugador no selecciona un tema, no debe comenzar la partida.
+* Mostrar mensajes claros cuando el jugador gane, pierda o no pueda realizar alguna acción.
+
+Quiero recibir el código completo del programa, separado por clases si es necesario, con todas las instrucciones para crearlo y ejecutarlo en Apache NetBeans.
+
+También quiero que tenga una interfaz gráfica atractiva, con:
+
+* Un barco donde estará el jugador.
+* Agua en movimiento.
+* Peces que naden de izquierda a derecha.
+* Una caña de pescar animada.
+* Un contador de tiempo y vidas.
+* Una tienda para vender los peces.
+* Pantallas de inicio, selección de tema, juego y resultados.
+
+El diseño debe parecer un pequeño videojuego, no solamente un programa con botones y cuadros de texto.
+
+
+
+1. El jugador abre el programa y aparece el menú principal.
+2. Presiona Jugar.
+3. Selecciona el tema Variables y tipos de datos.
+4. Aparece en un barco y recibe dos notas con preguntas o acertijos.
+5. Lanza la caña al agua e intenta atrapar peces.
+6. Pesca un pez que contiene una respuesta.
+7. Si la respuesta es correcta, consigue resolver uno de sus acertijos.
+8. Si la respuesta es incorrecta, puede llevar el pez a la tienda para venderlo y revisar las ofertas disponibles.
+9. Si consigue las dos respuestas antes de que termine el tiempo, gana la partida.
+10. Si se termina el tiempo, pierde una vida y debe volver a intentarlo. Si pierde sus tres vidas, termina el juego.
+
+
+
+Quiero que desarrolles el proyecto paso a paso y que no omitas partes del código. Primero crea la estructura del programa y después desarrolla cada pantalla y funcionalidad.
+
+Es importante que todas las opciones funcionen, que las animaciones sean fluidas y que el juego se pueda jugar de principio a fin. Hazlo todo en un solo archivo

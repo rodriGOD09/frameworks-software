@@ -1,4 +1,2 @@
-# frameworks-software
-#### Rodrigo André Márquez Rojas
-#### 3BMP#
-#### Emplea frameworks para el desarrollo de software 
+# pesca_y_aprende
+pesca y aprende es un programa dirigido para estudiantes de programación que deseen aprender los elementos básicos e iniciales como las variables y tipos de datos, las condicionales y los ciclos o bucles. consiste en pescar tus propias respuestas a preguntas, acertijos, codigos incompletos, etc,. mas que ser una competencia por puntje se centra en la destreza y la forma de aprendizaje de trabajar bajo presion teniendo un contador saber tomar decisiones ya sea arriegandote a contestar la respuesta con el riesgo de perder tiempo o de intercambiar una respuesta por otra con el comerciante, mi equipo y yo creemos que es una idea bastante interesante y original ya que no se trata principalmente de ganar algo o de conseguir puntos si no de aprender y tomar decisiones que es una gran parte de la programacion.
